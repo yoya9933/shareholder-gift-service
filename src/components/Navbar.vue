@@ -66,7 +66,7 @@ useEventListener('keydown', (e) => {
             to="/"
             class="block font-bold text-emerald-700 leading-tight whitespace-nowrap truncate text-base xl:text-xl"
           >
-            大倉代領股東紀念品
+            大倉代領股東紀念品｜零股代領推薦｜全台最大全餐業者
           </RouterLink>
         </div>
 
