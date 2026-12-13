@@ -1,5 +1,7 @@
 # 大倉代領股東紀念品服務網站
 
+![大倉代領股東紀念品服務網站](https://yoya9933.page/assets/projects/shareholder-cms.webp)
+
 為「大倉代領」實際營運的股東紀念品代領服務網站：公開前台展示服務方案與紀念品圖庫，管理後台（CMS）讓營運者不寫程式就能更新公告與商品。
 
 **正式網站：https://sharegift.tw/**
