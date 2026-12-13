@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { MapPin, Phone, Mail, Send } from 'lucide-vue-next'
 import { Button } from '@/components/ui/button'
+import ContactAddresses from './ContactAddresses.vue'
 </script>
 
 <template>
@@ -19,15 +20,15 @@ import { Button } from '@/components/ui/button'
         <!-- Contact info -->
         <div class="space-y-8">
           <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6">
-            <div class="flex items-start gap-4">
-              <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+            <div class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-3">
+              <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center sm:row-span-2">
                 <MapPin class="w-6 h-6 text-white" />
               </div>
-              <div>
-                <h4 class="text-lg font-bold text-white mb-1">地址</h4>
-                <p class="text-white/80">台北市民生東路三段31號11樓</p>
-                <p class="text-cyan-300 text-sm mt-1">（倉庫需預約）</p>
+              <div class="flex items-center self-center">
+                <h4 class="text-lg font-bold text-white">地址</h4>
+                <span class="text-cyan-100 text-sm">（倉庫需預約）</span>
               </div>
+              <ContactAddresses class="col-span-2 sm:col-span-1 text-white/90" />
             </div>
           </div>
 
