@@ -3,21 +3,21 @@ import { Vote, ShoppingCart, Truck } from 'lucide-vue-next'
 
 const services = [
   {
-    icon: Vote,
-    title: '自動投票功能',
-    description: '透過合作軟體廠商的系統自動投票。我們與專業軟體廠商合作，為您提供安全、可靠的自動投票服務，不再需要繁瑣的手動操作，大幅節省您的寶貴時間。',
-    color: 'from-blue-500 to-indigo-600'
-  },
-  {
     icon: ShoppingCart,
-    title: '一鍵購買',
-    description: '我們提供一鍵購買一股全餐功能，讓您能夠快速選擇一鍵掛單買進高機率發放870檔公司。',
+    title: '看名單，自己下單',
+    description: '我們把約 870 家常發紀念品的公司列成清單，也會教您用合作軟體一次下多筆單。買哪幾家、各買幾股，由您自己決定。',
     color: 'from-emerald-500 to-teal-600'
   },
   {
+    icon: Vote,
+    title: '在家完成電子投票',
+    description: '您可以用合作軟體自動投票。記得在截止前確認投票成功，並保存投票紀錄，方便辦理代領。',
+    color: 'from-blue-500 to-indigo-600'
+  },
+  {
     icon: Truck,
-    title: '全方位服務',
-    description: '只要是全餐客戶，全台免費送貨到府，且不需任何費用。',
+    title: '交給大倉代領、配送',
+    description: '我們核對資料後，幫您領取、整理紀念品，再依您選的方案安排配送。選方案一，全台免運費。',
     color: 'from-orange-500 to-red-500'
   }
 ]
@@ -31,7 +31,7 @@ const services = [
         <span class="text-emerald-600 font-semibold tracking-wide uppercase">Our Services</span>
         <h2 class="mt-2 text-3xl md:text-4xl font-bold text-gray-900">服務項目</h2>
         <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-          目前設置高機率發放約870檔公司的一股全餐模組可一鍵買齊，不必自己一股一股買，省時省力
+          想一次領多家公司的紀念品？您可以參考名單，每家公司各買一股。哪些公司能領、要準備什麼資料，都要看各公司當年的公告。
         </p>
       </div>
 

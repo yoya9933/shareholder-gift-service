@@ -4,15 +4,15 @@ import { Shield, Heart, Users, Headphones } from 'lucide-vue-next'
 const advantages = [
   {
     icon: Shield,
-    title: '安全可靠的互惠模式',
+    title: '帳戶自己管',
     subtitle: '不須綁約',
-    description: '不代購、不索取客戶帳密，完全安全透明的服務模式',
+    description: '股票由您自己下單，大倉不會向您索取證券帳號或密碼。',
   },
   {
     icon: Heart,
-    title: '客製化服務',
-    subtitle: '與社群交流',
-    description: '提供客製化選項，根據客戶需求設計全餐1與全餐2分配方式',
+    title: '家人可以分開選',
+    subtitle: '同住也能選不同方案',
+    description: '想收生活用品可選方案一，只想領超商卡可申請方案二，通過審核後就能使用。',
   },
   {
     icon: Users,
@@ -70,7 +70,7 @@ const advantages = [
               <ul class="space-y-2 text-gray-700">
                 <li class="flex items-center gap-2">
                   <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span>
-                  不代購、不需提供帳號密碼
+                  您自己下單，不用提供帳號密碼
                 </li>
                 <li class="flex items-center gap-2">
                   <span class="w-1.5 h-1.5 bg-blue-500 rounded-full"></span>

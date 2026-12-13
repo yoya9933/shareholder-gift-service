@@ -6,14 +6,14 @@ import { Button } from '@/components/ui/button'
 
 const plans = [
   {
-    name: '全餐方案一',
-    subtitle: '物品分配',
+    name: '方案一',
+    subtitle: '以生活用品為主',
     deliveryBenefit: '全台免費送貨到府',
-    description: '每年以實際領到公司數量均分，不收任何費用',
+    description: '依當年實際領到紀念品的公司家數平均分配，不收代領費。',
     features: [
-      '客戶可自選當年度熱門物品會幫入箱',
-      '不能選超商卡，以物品為主',
-      '未勾選完之數量將分配有使用期限之物品與票券',
+      '您可以從當年的熱門物品中挑選，我們會幫您裝箱',
+      '以實體物品為主，不能選超商卡',
+      '如果沒選滿，剩餘的份數會搭配有使用期限的物品和票券',
       '送貨前會做最後核對',
       '全台免費送貨到府',
     ],
@@ -21,29 +21,28 @@ const plans = [
     popular: true,
   },
   {
-    name: '全餐方案二',
-    subtitle: '超商卡分配',
+    name: '方案二',
+    subtitle: '只領超商卡',
     cardBenefit: '總金額年年破萬',
-    description: '年輕人在外租屋，無法領取大量生活用品者',
+    description: '適合租屋或家裡放不下大量生活用品的人。',
     features: [
-      '採審核機制通過者適用',
-      '只單分配當年7-11與全家超商卡',
-      '不取物品，純卡片',
-      '視各倉庫容納程度審核人數',
-      '同一地址家人可一半人選全餐1、一半人選全餐2',
+      '需先申請，通過審核後才能選用',
+      '只領當年的 7-ELEVEN 和全家超商卡，不領實體物品',
+      '名額依各倉庫的空間而定',
+      '同住的家人可以一半選方案一，一半選方案二',
     ],
     highlight: '租屋族首選',
     popular: false,
   },
   {
-    name: '全餐方案三',
-    subtitle: '懶人全包配置',
-    description: '模組內股東紀念品全領，全取不挑物',
+    name: '方案三',
+    subtitle: '全部代領，不挑品項',
+    description: '適合想把能領的紀念品都收下、不想逐件挑選的人。',
     features: [
-      '模組內股東紀念品全領，全取不挑物',
-      '需綁定大倉物流，送貨到府',
+      '名單上符合資格的紀念品都幫您代領，領到什麼就收到什麼',
+      '須由大倉物流送貨到府',
       '代領費 10 元',
-      '物流費 5 元 計費（物流處理包含 條碼印製 實領登記 核對檢貨 備箱入貨 送貨到府）',
+      '物流費 5 元，包含印條碼、登記、核對、裝箱和送貨到府',
     ],
     highlight: '想省心就選這個',
     popular: false,
@@ -65,7 +64,7 @@ const traditionalPricing = [
         <span class="text-emerald-600 font-semibold tracking-wide uppercase">Pricing Plans</span>
         <h2 class="mt-2 text-3xl md:text-4xl font-bold text-gray-900">方案說明</h2>
         <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-          提供多種靈活方案，滿足不同客戶的需求
+          想領多家公司的紀念品，可以選下面三種方案。只想領其中幾家，也可以指定公司，代領費依紀念品的價值而定。
         </p>
       </div>
 
@@ -144,7 +143,7 @@ const traditionalPricing = [
 
       <!-- Traditional pricing -->
       <div class="bg-gray-50 rounded-2xl p-8">
-        <h3 class="text-2xl font-bold text-gray-900 text-center mb-8">傳統散單代領</h3>
+        <h3 class="text-2xl font-bold text-gray-900 text-center mb-8">只領指定公司的紀念品</h3>
         
         <div class="grid sm:grid-cols-3 gap-6 max-w-3xl mx-auto">
           <Card 

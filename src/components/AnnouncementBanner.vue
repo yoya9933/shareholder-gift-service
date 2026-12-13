@@ -22,7 +22,7 @@ const latestAnnouncements = computed(() => announcements.value.slice(0, 2))
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center gap-4">
         <!-- Icon and title -->
-        <div class="flex items-center gap-3 shrink-0">
+        <div class="flex items-center gap-3 shrink-0" :class="{ 'max-sm:sr-only': latestAnnouncements.length }">
           <div class="w-10 h-10 bg-amber-500 rounded-full flex items-center justify-center">
             <Megaphone class="w-5 h-5 text-white" />
           </div>
@@ -31,7 +31,7 @@ const latestAnnouncements = computed(() => announcements.value.slice(0, 2))
 
         <!-- Announcements marquee -->
         <div class="flex-1 min-w-0">
-          <div class="flex flex-col md:flex-row gap-4 md:gap-8 flex-wrap">
+          <div class="flex flex-col md:flex-row gap-2 sm:gap-4 md:gap-8 flex-wrap">
             <div 
               v-for="announcement in latestAnnouncements" 
               :key="announcement.id"

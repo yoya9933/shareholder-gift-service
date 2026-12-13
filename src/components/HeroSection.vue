@@ -22,7 +22,7 @@ import { Phone, MessageCircle, Gift, CheckCircle } from 'lucide-vue-next'
         <!-- Badge -->
         <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-white mb-6">
           <Gift class="w-5 h-5" />
-          <span class="text-sm font-medium">一股即可領取股東紀念品</span>
+          <span class="text-sm font-medium">買一股也有機會領紀念品</span>
         </div>
 
         <!-- Main title -->
@@ -31,14 +31,14 @@ import { Phone, MessageCircle, Gift, CheckCircle } from 'lucide-vue-next'
           <span class="text-cyan-300">股東紀念品</span>
         </h1>
 
-        <p class="text-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-8">
-          只要一股即可領取，協助你抵銷生活開支、對抗通膨<br />
-          870檔高機率發放公司，一鍵買齊，省時省力
+        <p class="text-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-8 text-balance">
+          您自己買股票，我們幫您領紀念品。
+          <span class="block">大倉整理了常發紀念品的公司名單，也會教您怎麼下單。</span>
         </p>
 
         <!-- Feature tags -->
         <div class="flex flex-wrap justify-center gap-3 mb-10">
-          <span v-for="tag in ['一股全餐', '一鍵買齊', '自動投票', '免費送貨']" :key="tag" 
+          <span v-for="tag in ['公司名單', '下單教學', '自動投票', '送貨到府']" :key="tag"
                 class="inline-flex items-center gap-1 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-white">
             <CheckCircle class="w-4 h-4 text-cyan-300" />
             {{ tag }}

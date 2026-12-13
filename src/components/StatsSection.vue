@@ -2,9 +2,9 @@
 import { TrendingUp, Package, Truck, Clock } from 'lucide-vue-next'
 
 const stats = [
-  { icon: TrendingUp, value: '870+', label: '精選高發放率股票' },
+  { icon: TrendingUp, value: '870+', label: '名單上的公司家數' },
   { icon: Package, value: '10,000+', label: '年度代領紀念品數' },
-  { icon: Truck, value: '免費', label: '宅配到府服務' },
+  { icon: Truck, value: '免費', label: '方案一送貨到府' },
   { icon: Clock, value: '5+', label: '年服務經驗' }
 ]
 </script>

@@ -2,6 +2,7 @@ import { computed } from 'vue'
 import { useHead } from '@vueuse/head'
 import { useRoute } from 'vue-router'
 import { faqItems } from '@/data/faq'
+import { serviceDescription } from '@/data/seo'
 import type { Product } from '@/data/products'
 import type { Testimonial } from '@/data/testimonials'
 import type { JobPosition } from '@/data/positions'
@@ -26,7 +27,7 @@ const getBaseURL = () => import.meta.env.VITE_SEO_URL as string
 const organizationInfo = {
   name: '大倉代領股東紀念品',
   alternateName: '大倉代領',
-  description: '專業股東紀念品代領服務，只需一股即可領取，代購高機率發放股票，870檔精選公司，一鍵買齊，省時省力。',
+  description: serviceDescription,
   telephone: '0982-571-134',
   email: 'playegg903@gmail.com',
   logo: 'https://sharegift.tw/images/dacang-logo-20261016.jpg',
@@ -55,24 +56,28 @@ const organizationInfo = {
 // 服務項目資料
 const services = [
   {
-    name: '自動投票功能',
-    description: '透過合作軟體廠商的系統進行自動投票。我們與專業軟體廠商合作，為您提供安全、可靠、高效的自動投票服務。系統會按照您的需求自動進行投票操作，不再需要繁瑣的手動操作，大幅節省您的寶貴時間，讓您的投票流程更加便利。',
+    name: '公司名單和下單教學',
+    description: '大倉整理常發紀念品的公司名單，教您用合作軟體一次下多筆訂單。股票由您自己下單。',
   },
   {
-    name: '一鍵購買',
-    description: '我們提供一鍵購買一股全餐功能，讓您能夠快速選擇一鍵掛單買進高機率發放870檔公司。',
+    name: '電子投票',
+    description: '您可以用合作軟體自動投票，並在截止前確認結果、保存投票紀錄。',
   },
   {
-    name: '全方位配送服務',
-    description: '只要是全餐客戶，全台免費送貨到府，且不需任何費用。',
+    name: '紀念品代領和配送',
+    description: '您可以委託大倉一次代領多家公司的紀念品，也可以只領指定公司的紀念品。',
   },
   {
-    name: '全餐方案一 - 物品分配',
-    description: '每年以實際領到公司數量均分，客戶可自選當年度熱門物品，全台免費送貨到府。',
+    name: '方案一｜以生活用品為主',
+    description: '可挑選部分熱門物品，免代領費，全台免費送貨到府。',
   },
   {
-    name: '全餐方案二 - 超商卡分配',
-    description: '適合年輕人在外租屋，無法領取大量生活用品者，只單分配當年7-11與全家超商卡。',
+    name: '方案二｜只領超商卡',
+    description: '通過審核後，只領當年的 7-ELEVEN 和全家超商卡。',
+  },
+  {
+    name: '方案三｜全部代領，不挑品項',
+    description: '名單上符合資格的紀念品都幫您代領，由大倉物流送到家，另收代領費和物流費。',
   },
 ]
 

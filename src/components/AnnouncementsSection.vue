@@ -38,6 +38,9 @@ const groupedAnnouncements = computed(() => {
 
 // 計算是否為空狀態
 const isEmpty = computed(() => announcements.value.length === 0)
+const hasPlanTerms = computed(() =>
+  announcements.value.some(({ title, content }) => /全餐|散單/.test(title + content))
+)
 
 const formatContentLines = (content: string) => {
   const normalized = content.trim()
@@ -77,7 +80,10 @@ const formatContentLines = (content: string) => {
           公告區
         </div>
         <h2 class="mt-2 text-3xl md:text-4xl font-bold text-gray-900">最新通知與服務更新</h2>
-        <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+        <p v-if="hasPlanTerms" class="mt-4 text-gray-600 max-w-2xl mx-auto text-balance">
+          公告裡的「全餐」是照名單一次代領多家公司的紀念品。「散單」是只領您指定的幾家。
+        </p>
+        <p v-else class="mt-4 text-gray-600 max-w-2xl mx-auto">
           提供近期服務時程、方案調整、文件上傳注意事項等重要訊息。
         </p>
       </div>
