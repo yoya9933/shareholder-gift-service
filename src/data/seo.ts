@@ -20,7 +20,7 @@ export const seoConfigs: Record<string, SEOConfig> = {
     title: siteTitle,
     description: `${serviceDescription}聯絡電話：0982-571-134`,
     keywords: '股東紀念品,代領,股東禮品,一股,零股代領',
-    ogImage: 'https://sharegift.tw/images/dacang-logo-20261016.jpg'
+    ogImage: 'https://stockgift.com.tw/images/dacang-logo-20261016.jpg'
   },
   services: {
     title: `服務介紹 | ${siteTitle}`,

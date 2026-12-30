@@ -5,7 +5,7 @@ import router from './router'
 import { isSupabaseConfigured } from '@/lib/supabase'
 
 // 相容舊連結：將非 hash 路徑導向 hash 路由
-// 例如：https://sharegift.tw/admin -> https://sharegift.tw/#/admin
+// 例如：https://stockgift.com.tw/admin -> https://stockgift.com.tw/#/admin
 if (!window.location.hash && window.location.pathname !== '/') {
   const redirectUrl = `${window.location.origin}/#${window.location.pathname}${window.location.search}`
   window.location.replace(redirectUrl)

@@ -30,8 +30,8 @@ const organizationInfo = {
   description: serviceDescription,
   telephone: '0982-571-134',
   email: 'playegg903@gmail.com',
-  logo: 'https://sharegift.tw/images/dacang-logo-20261016.jpg',
-  image: 'https://sharegift.tw/images/dacang-logo-20261016.jpg',
+  logo: 'https://stockgift.com.tw/images/dacang-logo-20261016.jpg',
+  image: 'https://stockgift.com.tw/images/dacang-logo-20261016.jpg',
   priceRange: 'NT$10-NT$30',
   // 社群連結
   sameAs: [

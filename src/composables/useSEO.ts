@@ -44,7 +44,7 @@ export function useSEO() {
       },
       {
         property: 'og:image',
-        content: seoConfig.value.ogImage || 'https://sharegift.tw/images/dacang-logo-20261016.jpg'
+        content: seoConfig.value.ogImage || 'https://stockgift.com.tw/images/dacang-logo-20261016.jpg'
       },
       {
         property: 'og:type',
@@ -57,7 +57,7 @@ export function useSEO() {
       // Twitter Card
       {
         name: 'twitter:image',
-        content: seoConfig.value.ogImage || 'https://sharegift.tw/images/dacang-logo-20261016.jpg'
+        content: seoConfig.value.ogImage || 'https://stockgift.com.tw/images/dacang-logo-20261016.jpg'
       },
       {
         name: 'twitter:card',
