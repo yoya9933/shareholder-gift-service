@@ -1,45 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
-    <loc>https://example.com/</loc>
-    <lastmod>2026-01-27</lastmod>
+    <loc>https://stockgift.com.tw/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://example.com/#/services</loc>
-    <lastmod>2026-01-27</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://stockgift.com.tw/#/services</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/#/plans</loc>
-    <lastmod>2026-01-27</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://stockgift.com.tw/#/plans</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/#/gallery</loc>
-    <lastmod>2026-01-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://example.com/#/announcements</loc>
-    <lastmod>2026-01-27</lastmod>
+    <loc>https://stockgift.com.tw/#/gallery</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/#/products</loc>
-    <lastmod>2026-01-27</lastmod>
+    <loc>https://stockgift.com.tw/#/announcements</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/#/contact</loc>
-    <lastmod>2026-01-27</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://stockgift.com.tw/#/products</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stockgift.com.tw/#/recruitment</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stockgift.com.tw/#/community</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stockgift.com.tw/#/contact</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stockgift.com.tw/#/upload</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 </urlset>

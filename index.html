@@ -7,25 +7,86 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <meta name="theme-color" content="#059669" />
     
+    <!-- 資源預加載優化 -->
+    <!-- DNS 預解析 - 加速外部資源 -->
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    <link rel="dns-prefetch" href="https://custom-images.strikinglycdn.com" />
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+    
+    <!-- 預連接 - 建立 TCP/TLS 連線（支援 WebP/AVIF 格式協商） -->
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link rel="preconnect" href="https://custom-images.strikinglycdn.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- 預載入關鍵中文字體（700 weight，最常用子集） -->
+    <!-- 優先載入最常用的字形以減少 FCP/LCP 延遲 -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin
+      href="https://fonts.gstatic.com/s/notosanstc/v39/-nF7OG829Oofr2wohFbTp9iFOkMQAewlpbGXhhyYs0QF3kPVyLylzU95vTq1Ltj5xQez1g.119.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin
+      href="https://fonts.gstatic.com/s/notosanstc/v39/-nF7OG829Oofr2wohFbTp9iFOkMQAewlpbGXhhyYs0QF3kPVyLylzU95vTq1Ltj5xQez1g.118.woff2" />
+    
+    <!-- Google Fonts Noto Sans TC（僅在系統無該字體時載入）-->
+    <!-- font-display: swap 避免 FOIT (Flash of Invisible Text) -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    
+    <!-- 預載入首頁標誌，也作為搜尋結果偏好的代表圖片 -->
+    <link rel="preload" as="image" href="./images/dacang-logo-20261016.jpg" />
+    
+    <!-- 預加載主要 JavaScript 和 CSS（Vite 會自動注入，這裡作為備份） -->
+    <link rel="preload" as="script" href="data:video/mp2t;base64,aW1wb3J0IHsgY3JlYXRlQXBwIH0gZnJvbSAndnVlJwppbXBvcnQgJy4vc3R5bGUuY3NzJwppbXBvcnQgQXBwIGZyb20gJy4vQXBwLnZ1ZScKaW1wb3J0IHJvdXRlciBmcm9tICcuL3JvdXRlcicKaW1wb3J0IHsgaXNTdXBhYmFzZUNvbmZpZ3VyZWQgfSBmcm9tICdAL2xpYi9zdXBhYmFzZScKCi8vIOebuOWuueiIiumAo+e1kO+8muWwh+mdniBoYXNoIOi3r+W+keWwjuWQkSBoYXNoIOi3r+eUsQovLyDkvovlpoLvvJpodHRwczovL3N0b2NrZ2lmdC5jb20udHcvYWRtaW4gLT4gaHR0cHM6Ly9zdG9ja2dpZnQuY29tLnR3LyMvYWRtaW4KaWYgKCF3aW5kb3cubG9jYXRpb24uaGFzaCAmJiB3aW5kb3cubG9jYXRpb24ucGF0aG5hbWUgIT09ICcvJykgewogIGNvbnN0IHJlZGlyZWN0VXJsID0gYCR7d2luZG93LmxvY2F0aW9uLm9yaWdpbn0vIyR7d2luZG93LmxvY2F0aW9uLnBhdGhuYW1lfSR7d2luZG93LmxvY2F0aW9uLnNlYXJjaH1gCiAgd2luZG93LmxvY2F0aW9uLnJlcGxhY2UocmVkaXJlY3RVcmwpCn0KCmNvbnN0IGFwcCA9IGNyZWF0ZUFwcChBcHApCgovLyDplovnmbznkrDlooPoqr/oqabkv6Hmga8KaWYgKGltcG9ydC5tZXRhLmVudi5ERVYpIHsKICBjb25zb2xlLmxvZygn8J+agCDmh4nnlKjllZ/li5XkuK0uLi4nKQogIGNvbnNvbGUubG9nKCfwn5OLIOeSsOWig+iuiuaVuDonKQogIGNvbnNvbGUubG9nKCcgIC0gVklURV9TVVBBQkFTRV9VUkw6JywgaW1wb3J0Lm1ldGEuZW52LlZJVEVfU1VQQUJBU0VfVVJMID8gJ+KchSDlt7LphY3nva4nIDogJ+KdjCDmnKrphY3nva4nKQogIGNvbnNvbGUubG9nKCcgIC0gVklURV9TVVBBQkFTRV9BTk9OX0tFWTonLCBpbXBvcnQubWV0YS5lbnYuVklURV9TVVBBQkFTRV9BTk9OX0tFWSA/ICfinIUg5bey6YWN572uJyA6ICfinYwg5pyq6YWN572uJykKICBjb25zb2xlLmxvZygnICAtIFN1cGFiYXNlIOmAo+aOpeeLgOaFizonLCBpc1N1cGFiYXNlQ29uZmlndXJlZCgpID8gJ+KchSDlt7LpgKPmjqUnIDogJ+KdjCDmnKrpgKPmjqUnKQp9CgphcHAudXNlKHJvdXRlcikKYXBwLm1vdW50KCcjYXBwJykK" />
+    
     <!-- 基礎 SEO Meta 標籤 -->
-    <meta name="description" content="只需一股即可領取，代購高機率發放股票，代領股東紀念品。870檔精選公司，一鍵買齊，省時省力。聯絡電話：0982-571-134" />
-    <meta name="keywords" content="股東紀念品,代領,股東禮品,一股,股票代購,股東會,免費送貨" />
+    <meta name="description" content="想買容易發紀念品的股票？大倉提供約 870 家公司的名單和操作教學。您自己下單，我們幫您領紀念品、送到家。聯絡電話：0982-571-134" />
+    <meta name="keywords" content="股東紀念品,代領,股東禮品,一股,零股代領,股東會,免費送貨" />
     <meta name="author" content="大倉代領股東紀念品" />
     
     <!-- Open Graph (社群分享) -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="大倉代領股東紀念品 | 專業股東禮品代領服務" />
-    <meta property="og:description" content="只需一股即可領取，代購高機率發放股票，代領股東紀念品。870檔精選公司，一鍵買齊，省時省力。" />
-    <meta property="og:image" content="https://images.unsplash.com/photo-1553729459-efe14ef6055d?auto=format&fit=crop&w=1200&h=630&q=80" />
+    <meta property="og:title" content="大倉代領股東紀念品｜零股代領、送貨到府" />
+    <meta property="og:description" content="想買容易發紀念品的股票？大倉提供約 870 家公司的名單和操作教學。您自己下單，我們幫您領紀念品、送到家。" />
+    <meta property="og:image" content="https://stockgift.com.tw/images/dacang-logo-20261016.jpg" />
+    <meta property="og:image:width" content="382" />
+    <meta property="og:image:height" content="324" />
+    <meta property="og:image:alt" content="大倉代領股東紀念品標誌" />
+    <meta property="og:image:type" content="image/jpeg" />
     
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="大倉代領股東紀念品 | 專業股東禮品代領服務" />
-    <meta name="twitter:description" content="只需一股即可領取，代購高機率發放股票，代領股東紀念品。870檔精選公司。" />
+    <meta name="twitter:image" content="https://stockgift.com.tw/images/dacang-logo-20261016.jpg" />
+    <meta name="twitter:image:alt" content="大倉代領股東紀念品標誌" />
+    <meta name="twitter:title" content="大倉代領股東紀念品｜零股代領、送貨到府" />
+    <meta name="twitter:description" content="想買容易發紀念品的股票？大倉提供約 870 家公司的名單和操作教學。您自己下單，我們幫您領紀念品、送到家。" />
     
-    <title>大倉代領股東紀念品 | 專業股東禮品代領服務</title>
-    <script type="module" crossorigin src="./assets/index-C3i5AQx6.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D3aWwWqh.css">
+    <!-- 在原始 HTML 指定搜尋結果偏好的代表圖片，供爬蟲直接讀取 -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://stockgift.com.tw/#webpage",
+        "url": "https://stockgift.com.tw/",
+        "name": "大倉代領股東紀念品｜零股代領、送貨到府",
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://stockgift.com.tw/images/dacang-logo-20261016.jpg",
+          "contentUrl": "https://stockgift.com.tw/images/dacang-logo-20261016.jpg",
+          "width": 382,
+          "height": 324,
+          "caption": "大倉代領股東紀念品標誌"
+        }
+      }
+    </script>
+    <title>大倉代領股東紀念品｜零股代領、送貨到府</title>
+    <script type="module" crossorigin src="./assets/index-BvAao3rw.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vue-ecosystem-BooaHPwc.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-C2GAuPpb.js">
+    <link rel="modulepreload" crossorigin href="./assets/reka-ui-DP0AloYC.js">
+    <link rel="modulepreload" crossorigin href="./assets/vue-router-B-wxEqwz.js">
+    <link rel="modulepreload" crossorigin href="./assets/tailwind-utils-DUQkhbJ4.js">
+    <link rel="modulepreload" crossorigin href="./assets/vue-core-BixtLDXC.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-B9f-rRth.css">
   </head>
   <body>
     <div id="app"></div>
